@@ -1,5 +1,7 @@
 import Image from 'next/image'
 import { ModeToggle } from './_components/mode-toggle'
+import { cn } from '@/lib/utils'
+import { buttonVariants } from '@/components/ui/button'
 
 export default function Home() {
   return (
@@ -16,6 +18,13 @@ export default function Home() {
             <br />
             Desenvolvedor Full-<span className='text-primary'>Stack</span>
           </h1>
+          <p className='max-w-[42rem] leading-normal text-muted-foreground sm:text-xl sm:leading-8'>
+            Sou um desenvolvedor full-stack apaixonado por criar soluções web eficientes e escaláveis. Com experiência em <span className='text-primary'>Laravel & Next.js</span>, estou sempre em busca de novos desafios para aprimorar minhas habilidades e contribuir para projetos inovadores.
+          </p>
+          <div className='space-x-4'>
+            <a href='#feature' className='bg-primary py-2 px-4 text-md text-white rounded shadow-lg font-bold'>Veja meus projetos</a>
+            <a href='#faq' className={cn(buttonVariants({variant: 'outline', size:'lg'}))}>Contato</a>
+          </div>
         </div>
         <h1 className='text-primary'>Gabriel LP</h1>
       </section>
